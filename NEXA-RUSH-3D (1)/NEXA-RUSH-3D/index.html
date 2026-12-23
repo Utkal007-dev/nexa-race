@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>NEXA RUSH 3D</title><link rel="stylesheet" href="style.css"></head><body>
+<canvas id="c"></canvas>
+<div id="hud" hidden><div id="stats"></div><span><button data-a="cam">Camera</button> <button data-a="pause">Pause</button></span></div>
+<canvas id="map" width="150" height="150" hidden></canvas>
+<div id="keys" hidden>W gas · S brake/reverse · A D steer · Shift nitro · Space drift · C camera · P pause</div>
+<div id="tip" hidden><p></p><button>Skip tutorial</button></div>
+<div id="touch" hidden><span><button data-k="left">◀</button><button data-k="right">▶</button></span><span><button data-k="nitro">Nitro</button><button data-k="drift">Drift</button><button data-k="down">Brake</button><button data-k="up">Gas</button></span></div>
+<main id="ui"><h1>NEXA <b>RUSH</b></h1><p>Race. Drift. Win.</p><section id="panel">Loading… (needs internet)</section></main>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+window.THREE=THREE;
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+window.GLTFLoader=GLTFLoader;
+for(const n of ['storage','audio','cars','city','ads','icons','main']){const s=document.createElement('script');s.src='js/'+n+'.js';s.async=false;document.body.append(s)}
+</script></body></html>
